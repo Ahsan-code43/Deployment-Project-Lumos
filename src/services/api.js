@@ -1,11 +1,11 @@
-const BASE_URL = 'https://dummyjson.com'
+const BASE_URL = import.meta.env.VITE_API_BASE_URL;
 
 export async function getData(endpoint) {
-  const response = await fetch(`${BASE_URL}${endpoint}`)
+    const response = await fetch(`${BASE_URL}${endpoint}`);
 
-  if (!response.ok) {
-    throw new Error('Gagal mengambil data dari API')
-  }
+    if (!response.ok) {
+        throw new Error("Gagal mengambil data dari API");
+    }
 
-  return response.json()
+    return response.json();
 }
