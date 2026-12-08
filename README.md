@@ -1,6 +1,8 @@
 # LUMOS – React Mini Project
 LUMOS merupakan website Learning Management System (LMS) sederhana untuk pembelajaran bahasa Inggris. Project ini dibuat sebagai bagian dari Assignment Day 30 – Mini Project React pada Full Stack Web Development Bootcamp Dibimbing.
 
+Link Vercel = https://deployment-project-lumos-5s0c5o3j2-ahsan-4d21.vercel.app/
+
 ## 1. Project Overview
 
 Project ini merupakan pengembangan dari mini project React Styling sebelumnya dengan menambahkan integrasi API, daftar mentor, halaman detail mentor, dan pagination.
