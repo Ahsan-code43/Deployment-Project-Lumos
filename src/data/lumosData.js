@@ -28,19 +28,19 @@ export const features = [
 
 export const programs = [
   {
-    image: "/assets/program1.jpg",
+    image: "/assets/program1.webp",
     alt: "English Essential",
     title: "English Essential",
     description: "Mulai perjalanan bahasa Inggrismu dari dasar! Pelajari grammar, vocabulary dan cara menyusun kalimat dengan mudah.",
   },
   {
-    image: "/assets/program2.jpg",
+    image: "/assets/program2.webp",
     alt: "Speak UP!",
     title: "Speak UP!",
     description: "Bikin ngobrol bahasa Inggris jadi lebih percaya diri! Latih kemampuan speaking dan listening lewat percakapan sehari-hari.",
   },
   {
-    image: "/assets/program3.jpg",
+    image: "/assets/program3.webp",
     alt: "Career English",
     title: "Career English",
     description: "Buka lebih banyak peluang karier dengan bahasa Inggris! Belajar komunikasi profesional untuk interview, meeting dan dunia kerja.",
