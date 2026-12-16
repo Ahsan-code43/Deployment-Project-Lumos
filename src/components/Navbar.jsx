@@ -8,11 +8,11 @@ function Navbar({ navLinks }) {
             alt="LUMOS"
             width="510"
             height="170"
-            className="block w-[140px] lg:w-[170px]"
+            className="block h-[47px] w-[140px] object-contain lg:h-[57px] lg:w-[170px]"
           />
         </a>
 
-        <nav className="flex flex-wrap items-center justify-center gap-x-[18px] gap-y-3 md:gap-x-[15px] lg:gap-x-[30px]">
+        <nav className="flex max-w-[360px] flex-wrap items-center justify-center gap-x-[18px] gap-y-3 min-[28rem]:max-w-none md:gap-x-[15px] lg:gap-x-[30px]">
           {navLinks.map((menu) => (
             <a
               key={menu.href}

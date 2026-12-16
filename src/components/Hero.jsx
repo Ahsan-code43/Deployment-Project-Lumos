@@ -4,6 +4,8 @@ function Hero({ title, highlight, description }) {
       <div className="h-[235px] overflow-hidden rounded-xl md:h-[350px] lg:h-[440px]">
         <img
           src="/assets/hero.webp"
+          srcSet="/assets/hero-mobile.webp 768w, /assets/hero.webp 1536w"
+          sizes="(max-width: 1347px) 95vw, 1280px"
           alt="Belajar bahasa Inggris bersama LUMOS"
           width="1536"
           height="1024"
@@ -18,6 +20,7 @@ function Hero({ title, highlight, description }) {
           alt=""
           width="340"
           height="425"
+          loading="lazy"
           className="absolute top-1/2 left-5 hidden w-[170px] -translate-y-1/2 lg:block"
         />
 
@@ -51,6 +54,7 @@ function Hero({ title, highlight, description }) {
           alt=""
           width="340"
           height="425"
+          loading="lazy"
           className="absolute top-1/2 right-5 hidden w-[170px] -translate-y-1/2 lg:block"
         />
       </div>
