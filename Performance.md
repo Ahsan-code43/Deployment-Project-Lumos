@@ -13,9 +13,9 @@
 ## 2. Baseline Audit
 | Bukti Lighthouse | Performance / 100 | LCP (detik) | CLS | TBT (ms) |
 | --- | ---: | ---: | ---: | ---: |
-| [Before 1](performance/before1.html) | 72 | 36,5 | 0,000 | 0 |
-| [Before 2](performance/before2.html) | 63 | 36,5 | 0,201 | 0 |
-| [Before 3](performance/before3.html) | 63 | 36,4 | 0,201 | 0 |
+| [Before 1](performance/before1.png) | 72 | 36,5 | 0,000 | 0 |
+| [Before 2](performance/before2.png) | 63 | 36,5 | 0,201 | 0 |
+| [Before 3](performance/before3.png) | 63 | 36,4 | 0,201 | 0 |
 
 Ketiga audit mencatat Accessibility 100, Best Practices 92 dan SEO 83. Angka pada tabel mengikuti pembulatan yang ditampilkan Lighthouse.
 
@@ -34,7 +34,7 @@ Konten pertama muncul setelah sekitar 2,3 detik, tetapi foto utama baru terlihat
 
 ## 5. Bukti Lighthouse optimasi pertama
 
-[Optimisasi Pertama](performance/after1.html)
+[Optimisasi Pertama](performance/after1.png)
 
 | Performance | Accessibility | Best Practices | SEO | LCP | CLS | TBT |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -58,7 +58,7 @@ Halaman juga masih bergeser. Lighthouse menandai ukuran logo dan  font sebagai k
 
 ## 7. Bukti Lighthouse optimasi kedua
 
-[Optimisasi Kedua](performance/after2.html)
+[Optimisasi Kedua](performance/after2.png)
 
 | Hasil | Optimasi 1 | Optimasi 2 |
 | --- | ---: | ---: |
